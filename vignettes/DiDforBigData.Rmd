@@ -43,6 +43,7 @@ To use the package after it is installed:
 
 ```{r echo = TRUE, eval = TRUE, message=FALSE}
 library(DiDforBigData)
+library(data.table)
 ```
 
 It is recommended to also make sure these optional packages have been installed:
