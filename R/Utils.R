@@ -74,7 +74,7 @@ Errorhandle.mclapply <- function (X, FUN, mc.cores=1, rbind_output=FALSE, print_
 }
 
 #' @importFrom stats arima.sim ecdf lm na.omit nobs rnorm runif var vcov as.formula
-#' @importFrom data.table .N .SD copy data.table rbindlist setDT setnames `:=`
+#' @importFrom data.table .GRP .N .SD copy data.table rbindlist setDT setnames `:=`
 #' @importFrom sandwich vcovCL vcovHC
 NULL
 

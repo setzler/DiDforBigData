@@ -7,10 +7,10 @@ Description: Provides a big-data-friendly and memory-efficient difference-in-dif
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.2.3
 Depends: 
-    data.table,
     sandwich
+Imports:
+    data.table
 Suggests:
     ggplot2,
     knitr,
@@ -22,3 +22,4 @@ Suggests:
 VignetteBuilder: knitr
 URL: https://setzler.github.io/DiDforBigData/
 BugReports: https://github.com/setzler/DiDforBigData/issues
+Config/roxygen2/version: 8.0.0

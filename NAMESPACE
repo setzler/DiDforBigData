@@ -3,6 +3,7 @@
 export(DiD)
 export(DiDge)
 export(SimDiD)
+importFrom(data.table,.GRP)
 importFrom(data.table,.N)
 importFrom(data.table,.SD)
 importFrom(data.table,`:=`)

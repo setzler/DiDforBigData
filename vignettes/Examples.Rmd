@@ -33,6 +33,7 @@ If the package is installed, make sure that you load it:
 
 ```{r echo=TRUE, eval = TRUE, message=FALSE}
 library(DiDforBigData)
+library(data.table)
 ```
 
 
